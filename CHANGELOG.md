@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1 — 2026-12-28
+
+- Open WebUI v0.11.4 → v0.14.3 (automatic upstream update).
+
 ## 1.4.0 — 2026-11-13
 
 ### Added
